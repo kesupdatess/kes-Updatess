@@ -1,236 +1,38 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>KES Updates | Policy</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Policy &amp; Privacy | KES Updates</title>
+<meta name="description" content="Privacy, independence, content guidelines and paid collaboration policy for KES Updates, a student-run initiative since 2024.">
+<meta name="theme-color" content="#f8f4e8">
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
-body{background:linear-gradient(135deg,#f0f9ff,#e0f2fe,#f0f9ff);min-height:100vh;color:#1e293b;padding:20px;}
-body.dark{background:linear-gradient(135deg,#0f172a,#1e1b4b,#0f172a);color:#f8fafc;}
-.container{max-width:900px;margin:0 auto;}
-.card{background:rgba(255,255,255,0.92);border:1px solid rgba(59,130,246,0.15);border-radius:24px;padding:24px;margin-bottom:20px;box-shadow:0 4px 20px rgba(30,58,138,0.08);}
-body.dark .card{background:rgba(30,41,59,0.85);border-color:rgba(99,102,241,0.15);}
-h1{font-size:2rem;font-weight:800;background:linear-gradient(135deg,#1e3a8a,#2563eb,#3b82f6);-webkit-background-clip:text;background-clip:text;color:transparent;text-align:center;margin-bottom:8px;}
-h2{font-size:1.3rem;color:#1e40af;margin-bottom:14px;}
-body.dark h2{color:#93c5fd;}
-p{color:#475569;line-height:1.6;font-size:0.92rem;margin-bottom:10px;}
-body.dark p{color:#cbd5e1;}
-.theme-toggle{position:fixed;top:16px;right:16px;background:rgba(255,255,255,0.9);border-radius:50px;padding:5px 10px;border:1px solid rgba(59,130,246,0.15);z-index:99;}
-body.dark .theme-toggle{background:rgba(30,41,59,0.9);border-color:rgba(99,102,241,0.2);}
-.theme-toggle button{background:none;border:none;cursor:pointer;font-size:18px;padding:3px 6px;}
-.email-box{background:linear-gradient(135deg,rgba(59,130,246,0.1),rgba(37,99,235,0.05));border:2px solid rgba(59,130,246,0.25);border-radius:18px;padding:20px;text-align:center;margin-bottom:20px;}
-body.dark .email-box{background:rgba(59,130,246,0.15);border-color:rgba(59,130,246,0.3);}
-.email-box .icon{font-size:2.2rem;margin-bottom:6px;}
-.email-box .label{font-size:0.78rem;font-weight:700;color:#1e40af;text-transform:uppercase;letter-spacing:1px;}
-body.dark .email-box .label{color:#93c5fd;}
-.email-box .email{font-size:1.3rem;font-weight:800;color:#2563eb;margin-top:6px;word-break:break-all;}
-body.dark .email-box .email{color:#60a5fa;}
-.email-box .email a{color:inherit;text-decoration:none;}
-.email-box .email a:hover{text-decoration:underline;}
-.email-box .sub{font-size:0.75rem;color:#64748b;margin-top:6px;}
-body.dark .email-box .sub{color:#94a3b8;}
-.badges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px;}
-.badge{font-size:0.72rem;font-weight:700;padding:4px 12px;border-radius:50px;}
-.badge-green{background:rgba(16,185,129,0.1);color:#059669;border:1px solid rgba(16,185,129,0.2);}
-.badge-blue{background:rgba(59,130,246,0.1);color:#2563eb;border:1px solid rgba(59,130,246,0.2);}
-.badge-purple{background:rgba(139,92,246,0.1);color:#7c3aed;border:1px solid rgba(139,92,246,0.2);}
-.policy-item{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid rgba(59,130,246,0.1);}
-.policy-item:last-child{border-bottom:none;}
-.num{flex-shrink:0;width:32px;height:32px;background:linear-gradient(135deg,#3b82f6,#2563eb);color:white;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.85rem;}
-body.dark .num{background:linear-gradient(135deg,#6366f1,#4f46e5);}
-.policy-item h3{font-size:0.95rem;color:#1e40af;margin-bottom:4px;}
-body.dark .policy-item h3{color:#93c5fd;}
-.policy-item p{font-size:0.85rem;margin:0;}
-.faq-item{background:rgba(255,255,255,0.7);border:1px solid rgba(59,130,246,0.12);border-radius:12px;margin-bottom:8px;overflow:hidden;}
-body.dark .faq-item{background:rgba(30,41,59,0.5);border-color:rgba(99,102,241,0.15);}
-.faq-q{padding:12px 16px;font-weight:600;font-size:0.9rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;}
-.faq-toggle{color:#3b82f6;font-size:1.2rem;transition:transform 0.3s;}
-.faq-item.open .faq-toggle{transform:rotate(45deg);}
-.faq-a{max-height:0;overflow:hidden;transition:max-height 0.3s,padding 0.3s;padding:0 16px;font-size:0.85rem;color:#475569;}
-body.dark .faq-a{color:#cbd5e1;}
-.faq-item.open .faq-a{max-height:300px;padding:0 16px 12px;}
-.grievance{background:linear-gradient(135deg,rgba(239,68,68,0.06),rgba(220,38,38,0.03));border:2px solid rgba(239,68,68,0.2);border-radius:18px;padding:20px;margin-top:16px;}
-body.dark .grievance{background:rgba(239,68,68,0.08);border-color:rgba(239,68,68,0.2);}
-.grievance h3{color:#dc2626;margin-bottom:10px;}
-body.dark .grievance h3{color:#fca5a5;}
-.grievance ul{list-style:none;margin:10px 0;}
-.grievance li{padding:5px 0 5px 22px;position:relative;font-size:0.85rem;color:#475569;}
-body.dark .grievance li{color:#cbd5e1;}
-.grievance li::before{content:'✓';position:absolute;left:0;color:#10b981;font-weight:700;}
-.grievance-email{display:inline-block;background:rgba(59,130,246,0.1);color:#1e40af;padding:8px 16px;border-radius:50px;font-weight:700;font-size:0.85rem;text-decoration:none;margin-top:8px;border:1px solid rgba(59,130,246,0.2);}
-body.dark .grievance-email{background:rgba(99,102,241,0.15);color:#93c5fd;border-color:rgba(99,102,241,0.25);}
-.actions{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap;}
-.action-btn{flex:1;min-width:100px;padding:10px;border-radius:10px;background:rgba(255,255,255,0.8);border:1px solid rgba(59,130,246,0.15);color:#1e40af;font-weight:600;font-size:0.82rem;cursor:pointer;font-family:'Poppins',sans-serif;}
-body.dark .action-btn{background:rgba(30,41,59,0.7);border-color:rgba(99,102,241,0.2);color:#e2e8f0;}
-.action-btn:hover{background:rgba(59,130,246,0.1);}
-.agree-box{background:linear-gradient(135deg,rgba(16,185,129,0.08),rgba(5,150,105,0.04));border:2px solid rgba(16,185,129,0.25);border-radius:14px;padding:16px;margin-top:16px;text-align:center;}
-.agree-text{font-size:0.85rem;color:#059669;font-weight:600;margin-bottom:10px;}
-body.dark .agree-text{color:#34d399;}
-.agree-btn{background:linear-gradient(135deg,#10b981,#059669);color:white;border:none;padding:10px 24px;border-radius:50px;font-weight:700;cursor:pointer;font-family:'Poppins',sans-serif;}
-.agree-btn.agreed{background:#64748b;cursor:default;}
-.toast{position:fixed;bottom:30px;left:50%;transform:translateX(-50%);background:#1e293b;color:white;padding:12px 24px;border-radius:50px;font-weight:500;z-index:2000;font-size:0.85rem;}
-footer{text-align:center;padding:20px;font-size:0.75rem;opacity:0.7;color:#475569;}
-@media(max-width:600px){h1{font-size:1.5rem;}.actions{flex-direction:column;}.email-box .email{font-size:1rem;}}
-@media print{.theme-toggle,.actions,.agree-box{display:none;}.card{box-shadow:none;border:1px solid #ccc;}}
+:root{--paper:#f8f4e8;--ink:#202a3e;--blue:#304bac;--muted:#566175;--yellow:#ffcf54;--line:#d9d9d0}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--blue);text-underline-offset:3px;overflow-wrap:anywhere}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:4px}.wrap{max-width:1100px;margin:auto;padding:0 24px}.nav{border-bottom:1px solid var(--line)}.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-block:18px}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:850;letter-spacing:-.5px}.mark{display:grid;place-items:center;background:var(--yellow);border:2px solid var(--ink);width:38px;height:38px;border-radius:11px;transform:rotate(-5deg);font-weight:900}.home{font-size:.85rem;font-weight:700}.hero{display:grid;grid-template-columns:1fr 290px;align-items:center;gap:40px;padding:64px 0 46px}.eyebrow{font-size:.72rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--blue)}h1{font-size:clamp(42px,7vw,76px);line-height:1.02;letter-spacing:-.065em;margin:12px 0 20px}h1 span{color:var(--blue)}.lead{font-size:1.08rem;color:var(--muted);max-width:570px;margin:0 0 12px}.stamp{font-size:.8rem;color:var(--muted)}.illustration{width:100%;max-width:280px;margin:auto}.float{animation:bob 4s ease-in-out infinite;transform-origin:center}@keyframes bob{50%{transform:translateY(-6px)}}.layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:55px}.toc{position:sticky;top:20px;border-top:2px solid var(--ink);padding:14px 0}.toc strong{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase}.toc a{display:block;padding:9px 0;font-size:.88rem;text-decoration:none;color:var(--muted);border-bottom:1px solid var(--line)}.toc a:hover{color:var(--blue)}.panel{background:#fffefa;border:1px solid var(--line);border-radius:20px;padding:clamp(20px,4vw,40px);box-shadow:0 5px 0 #e5e1d6;margin-bottom:20px}.section-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}.num{color:var(--blue);font-weight:900;font-size:.8rem;letter-spacing:.09em}.panel h2{font-size:clamp(22px,3vw,30px);letter-spacing:-.04em;line-height:1.18;margin:0}.panel h3{font-size:1rem;margin:20px 0 4px}.panel p{margin:9px 0;color:var(--muted)}.panel ul{padding-left:21px;color:var(--muted)}.panel li{margin:5px 0}.contact{background:var(--blue);color:#fff;border:0;box-shadow:0 5px 0 #223777}.contact p{color:#e7ecff}.contact .num{color:var(--yellow)}.contact a{color:white}.contact .cta{display:inline-block;background:var(--yellow);color:var(--ink);padding:11px 17px;border:2px solid var(--ink);border-radius:9px;text-decoration:none;font-weight:800;margin:12px 0}.contact .email{font-weight:700}.faq details{border-top:1px solid var(--line);padding:13px 0}.faq summary{cursor:pointer;font-weight:700}.faq details p{padding-left:0}.foot{border-top:1px solid var(--line);padding:22px 0 35px;font-size:.8rem;color:var(--muted)}.foot .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}.foot a{margin-right:10px}.print{background:transparent;border:1px solid var(--line);border-radius:8px;padding:6px 12px;color:var(--blue)}@media(max-width:760px){.wrap{padding-inline:18px}.hero{grid-template-columns:1fr;gap:15px;padding:38px 0 30px}.illustration{max-width:190px}.layout{grid-template-columns:1fr;gap:16px}.toc{position:static;display:flex;flex-wrap:wrap;gap:8px;border-top:1px solid var(--line)}.toc strong{width:100%}.toc a{border:1px solid var(--line);padding:5px 9px;border-radius:8px;font-size:.8rem}.panel{border-radius:15px}.foot .wrap{display:block}}@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}@media print{body{background:white}.nav,.toc,.illustration,.print,#kes-analytics-panel,#kes-analytics-settings{display:none!important}.hero,.layout{display:block;padding:0}.panel{box-shadow:none;border:0;padding:12px 0;break-inside:avoid}.contact{background:white;color:var(--ink)}.contact p,.contact a{color:var(--ink)}}
+</style></head><body>
+<header class="nav"><div class="wrap"><a class="brand" href="index.html"><span class="mark">K!</span>KES Updates.</a><a class="home" href="index.html">← Back to home</a></div></header>
+<main class="wrap"><section class="hero"><div><span class="eyebrow">Transparency matters / Since 2024</span><h1>Policy &amp;<br><span>Disclaimer.</span></h1><p class="lead">Students ke liye banaya hai. Isliye hum chahte hain ki aapko clearly pata ho ki KES Updates kya hai, information kaise share karta hai aur aapki privacy kaise handle hoti hai.</p><p class="stamp">Updated: 14 December 2026 · Version 4.0</p></div>
+<svg class="illustration" viewBox="0 0 280 250" role="img" aria-label="Illustration of a notebook with a privacy shield"><g stroke="#202a3e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><path d="M39 198 Q140 220 244 198" fill="none" stroke-dasharray="3 9"/><g transform="rotate(-8 125 120)"><rect x="45" y="32" width="154" height="179" rx="11" fill="#304bac"/><rect x="56" y="25" width="154" height="179" rx="10" fill="#fffefa"/><path d="M73 25v179" fill="none"/><path d="M90 61h92M90 83h73M90 105h83M90 127h63M90 149h76" stroke="#9ba9d3" stroke-width="3"/><path d="M48 51h15M48 81h15M48 111h15M48 141h15M48 171h15" stroke-width="5"/></g><g class="float"><path d="M161 103l58-20 0 51q0 39-58 60-58-21-58-60v-51z" fill="#ffcf54" transform="translate(22 0) scale(.9 1)"/><path d="M143 138l17 18 33-39" fill="none" stroke-width="8"/><path d="M229 38v23m-11-11h22M27 111v19m-9-9h18" fill="none"/></g></g></svg></section>
+<div class="layout"><nav class="toc" aria-label="On this page"><strong>On this page</strong><a href="#independence">01 / Independence</a><a href="#information">02 / Information &amp; content</a><a href="#privacy">03 / Privacy &amp; analytics</a><a href="#collaboration">04 / Paid collaborations</a><a href="#terms">05 / Terms of use</a><a href="#contact">06 / Report an issue</a><a href="#faq">07 / FAQs</a></nav>
+<article>
+<section class="panel" id="independence"><div class="section-head"><span class="num">01</span><h2>Independent student initiative</h2></div><p>KES Updates is an independent, student-run initiative established in 2024 to help students access useful college information. It is not an official department or authorised representative of KES Shroff College.</p><p>College names and references are used for identification and informational purposes. Being followed by students, teachers or college clubs does not imply formal endorsement or affiliation.</p></section>
+<section class="panel" id="information"><div class="section-head"><span class="num">02</span><h2>Information &amp; content</h2></div><h3>Accuracy</h3><p>We aim to share helpful and accurate information, but dates, fees, rules and notices may change. Always verify important information with official college sources. Calculators are for guidance, not official attendance or fee determinations.</p><h3>Consent &amp; intellectual property</h3><p>Our policy is to obtain appropriate consent before publishing identifiable personal content. Please respect others’ privacy and copyright. Original content belongs to its respective rights holders; third-party material remains the property of its owners. Do not reuse protected material without permission or another lawful basis.</p><h3>Third-party links</h3><p>Links to college websites, ERP, documents, Instagram and other external resources are provided for convenience. External services have their own terms and privacy practices; we do not control their content or availability.</p></section>
+<section class="panel" id="privacy"><div class="section-head"><span class="num">03</span><h2>Privacy, data &amp; cookies</h2></div><p>The redesigned KES Updates pages are static and do not require a KES Updates login or application database. The student calculators process entered values in your browser.</p><h3>Google Analytics</h3><p>We use Google Analytics to understand website usage, such as visits, pages viewed, device or browser information and traffic sources. When enabled, Google Analytics may use cookies and process usage information on Google's systems. We do not intentionally send student names, email addresses or calculator inputs to Analytics.</p><p>In the updated pages, optional analytics loads only after you choose Allow. Your preference is stored locally in your browser, and you can change it using Analytics settings. Turning it off stops future collection from these updated pages; it does not erase information previously sent. Browser settings and Google's <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Analytics opt-out add-on</a> offer additional controls.</p><p>Read <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">how Google uses information from partner websites</a> and its <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>.</p><h3>Email enquiries</h3><p>If you contact us by email, we receive the information you choose to share so we can respond, address a report or discuss an enquiry. Avoid sending passwords, student IDs, financial details or other unnecessary sensitive information.</p><p>Website hosting and external services may process technical information under their own privacy policies.</p></section>
+<section class="panel" id="collaboration"><div class="section-head"><span class="num">04</span><h2>Paid collaborations only</h2></div><p>Student resources are intended to be freely accessible. Brand promotions, sponsored content and advertising partnerships are paid and subject to mutual agreement. We aim to clearly identify promotional content. A collaboration does not imply endorsement by the college.</p><p>Business enquiries: <a href="mailto:kesupdatess@gmail.com?subject=Paid%20Collaboration%20Enquiry">kesupdatess@gmail.com</a>.</p></section>
+<section class="panel" id="terms"><div class="section-head"><span class="num">05</span><h2>Terms of use</h2></div><p>Use the platform responsibly and in accordance with applicable law. Do not misuse content, impersonate others or infringe rights. We may remove inappropriate content or restrict misuse where possible.</p><p>Information is provided for general student assistance. To the extent permitted by law, KES Updates is not responsible for losses arising from reliance on unofficial information or third-party services. Nothing here excludes rights or liabilities that cannot lawfully be excluded.</p><p>These terms are subject to applicable Indian law and the jurisdiction of competent courts in Mumbai, where legally applicable. This policy may be revised as the initiative changes; the update date will identify the latest version.</p></section>
+<section class="panel contact" id="contact"><div class="section-head"><span class="num">06</span><h2>Something not right? Tell us.</h2></div><p>For corrections, privacy concerns, copyright or content removal requests, please share the relevant link and a short explanation by email. We will review the request and aim to acknowledge it within 24–48 hours, subject to availability and any applicable legal requirements.</p><a class="cta" href="mailto:kesupdatess@gmail.com?subject=Content%20or%20Privacy%20Concern">Report an issue ↗</a><p class="email"><a href="mailto:kesupdatess@gmail.com">kesupdatess@gmail.com</a></p></section>
+<section class="panel faq" id="faq"><div class="section-head"><span class="num">07</span><h2>Frequently asked questions</h2></div><details><summary>Kya yeh official college website hai?</summary><p>Nahi. KES Updates ek independent student-run initiative hai.</p></details><details><summary>Kya students se paise liye jaate hain?</summary><p>Hamare student resources free hain. Sirf promotional collaborations paid hain. College fees ya third-party services alag ho sakti hain.</p></details><details><summary>Mera data kahan jaata hai?</summary><p>Calculator values browser mein rehti hain. Optional Google Analytics enable karne par usage data Google ke systems par process ho sakta hai. Email karne par aapki shared information email service se receive hoti hai.</p></details><details><summary>Galat information ya photo kaise report karein?</summary><p>kesupdatess@gmail.com par relevant link aur concern bhejein. Hum request review karenge.</p></details></section>
+</article></div></main>
+<footer class="foot"><div class="wrap"><div><strong>KES Updates.</strong> · By students. For students. Since 2024.</div><div><a href="index.html">Home</a><a href="https://instagram.com/kes_updatess" target="_blank" rel="noopener noreferrer">Instagram</a><button class="print" type="button" onclick="window.print()">Print policy</button></div></div></footer>
+
+<style>
+#kes-analytics-panel{position:fixed;z-index:9999;bottom:16px;right:16px;width:min(390px,calc(100% - 32px));padding:15px 17px;background:#fffefa;color:#202a3e;border:1px solid #bfc4d2;border-radius:14px;box-shadow:0 6px 25px #202a3e26;font:14px/1.45 system-ui,sans-serif}#kes-analytics-panel[hidden]{display:none}#kes-analytics-panel strong{display:block;font-size:15px;margin-bottom:4px}#kes-analytics-panel p{margin:0 0 10px;color:#566175}#kes-analytics-panel a{color:#304bac;text-decoration:underline}#kes-analytics-panel div{display:flex;gap:8px}#kes-analytics-panel button,#kes-analytics-settings{cursor:pointer;font:600 13px/1.3 system-ui,sans-serif;border:1px solid #304bac;border-radius:8px;padding:9px 12px;background:#fffefa;color:#304bac}#kes-analytics-panel #kes-analytics-allow{background:#304bac;color:white}#kes-analytics-settings{display:block;margin:12px auto 18px}#kes-analytics-panel button:focus-visible,#kes-analytics-settings:focus-visible{outline:3px solid #f0b947;outline-offset:3px}@media print{#kes-analytics-panel,#kes-analytics-settings{display:none!important}}
 </style>
-</head>
-<body>
-
-<div class="theme-toggle">
-  <button onclick="setTheme('light')">☀️</button>
-  <button onclick="setTheme('dark')">🌙</button>
-</div>
-
-<div class="container">
-  <h1>📄 Policy & Disclaimer</h1>
-  <p style="text-align:center;margin-bottom:20px;">Legal guidelines & transparency for KES Updates</p>
-
-  <div class="card">
-    <h2>📄 Public Disclaimer & Policy Notice</h2>
-    
-    <div class="badges">
-      <span class="badge badge-green">🕒 Updated: June 2026</span>
-      <span class="badge badge-blue">📋 Version 3.0</span>
-      <span class="badge badge-purple">⚖️ IT Act 2000</span>
-    </div>
-
-    <div class="email-box">
-      <div class="icon">📧</div>
-      <div class="label">Primary Contact</div>
-      <div class="email"><a href="mailto:kesupdatess@gmail.com">kesupdatess@gmail.com</a></div>
-      <div class="sub">✉️ We respond within 24–48 hours</div>
-    </div>
-
-    <p style="background:rgba(59,130,246,0.06);padding:14px;border-radius:12px;border:1px solid rgba(59,130,246,0.15);">
-      <strong>KES Updates</strong> is a student-managed independent portal. By using this platform, you agree to the following terms.
-    </p>
-
-    <div class="policy-item"><span class="num">1</span><div><h3>Independent Platform</h3><p>Not an official body of KES Shroff College. References are for identification only.</p></div></div>
-    <div class="policy-item"><span class="num">2</span><div><h3>Legal Compliance</h3><p>Complies with Article 19(1)(a), IT Act 2000, IT Rules 2021, Copyright Act 1957.</p></div></div>
-    <div class="policy-item"><span class="num">3</span><div><h3>Consent & Privacy</h3><p>No personal content published without free, informed consent.</p></div></div>
-    <div class="policy-item"><span class="num">4</span><div><h3>Intellectual Property</h3><p>All original content protected under Copyright Act 1957. Unauthorized use prohibited.</p></div></div>
-    <div class="policy-item"><span class="num">5</span><div><h3>Accuracy of Information</h3><p>We strive for accuracy but don't guarantee it. Verify with college for critical info.</p></div></div>
-    <div class="policy-item"><span class="num">6</span><div><h3>Third-Party Links</h3><p>Not responsible for content on external websites or social media.</p></div></div>
-    <div class="policy-item"><span class="num">7</span><div><h3>Collaborations</h3><p>Mentions/collaborations don't imply endorsement or legal association.</p></div></div>
-    <div class="policy-item"><span class="num">8</span><div><h3>Limitation of Liability</h3><p>Content shared for informational purposes only. We disclaim all liability.</p></div></div>
-    <div class="policy-item"><span class="num">9</span><div><h3>Data & Cookies</h3><p>LocalStorage stores preferences on your device only. We use Google Analytics.</p></div></div>
-    <div class="policy-item"><span class="num">10</span><div><h3>Content Removal</h3><p>Email <strong>kesupdatess@gmail.com</strong> for takedown requests. Action within 24–48 hrs.</p></div></div>
-    <div class="policy-item"><span class="num">11</span><div><h3>Termination</h3><p>We reserve the right to restrict access for violations of these terms.</p></div></div>
-    <div class="policy-item"><span class="num">12</span><div><h3>Jurisdiction</h3><p>Governed by Indian law. Mumbai courts have exclusive jurisdiction.</p></div></div>
-    <div class="policy-item"><span class="num">13</span><div><h3>Amendments</h3><p>We may update this policy anytime. Continued use = acceptance of changes.</p></div></div>
-
-    <div class="actions">
-      <button class="action-btn" onclick="window.print()">🖨️ Print</button>
-      <button class="action-btn" onclick="sharePolicy()">📤 Share</button>
-      <button class="action-btn" onclick="copyLink()">🔗 Copy Link</button>
-      <button class="action-btn" onclick="location.href='mailto:kesupdatess@gmail.com'">📧 Email</button>
-    </div>
-
-    <div class="agree-box">
-      <div class="agree-text">✅ By using KES Updates, you agree to this policy.</div>
-      <button class="agree-btn" id="agreeBtn" onclick="handleAgree()">I Have Read & Understood</button>
-    </div>
-  </div>
-
-  <div class="card">
-    <h2>⚖️ Grievance Officer</h2>
-    <div class="grievance">
-      <h3>👨‍⚖️ As per IT Act 2000</h3>
-      <p>Designated Grievance Officer to address complaints:</p>
-      <ul>
-        <li><strong>Email:</strong> kesupdatess@gmail.com</li>
-        <li><strong>Response:</strong> Within 24–48 hours</li>
-        <li><strong>Resolution:</strong> Within 15 days</li>
-      </ul>
-      <p><strong>Contact for:</strong></p>
-      <ul>
-        <li>Content violating guidelines</li>
-        <li>Privacy breaches</li>
-        <li>Copyright infringement</li>
-        <li>Defamatory/unlawful content</li>
-      </ul>
-      <a href="mailto:kesupdatess@gmail.com?subject=Grievance%20Report" class="grievance-email">📧 Contact Grievance Officer</a>
-    </div>
-  </div>
-
-  <div class="card">
-    <h2>❓ FAQs</h2>
-    <div class="faq-item">
-      <div class="faq-q" onclick="toggleFaq(this)"><span>🤔 Kya yeh official page hai?</span><span class="faq-toggle">+</span></div>
-      <div class="faq-a">Nahi, yeh independent student-run portal hai. College se officially affiliated nahi hain.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-q" onclick="toggleFaq(this)"><span>🔒 Mera data kahan store hota hai?</span><span class="faq-toggle">+</span></div>
-      <div class="faq-a">Preferences aapke browser ke localStorage mein — humare servers par nahi jaata.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-q" onclick="toggleFaq(this)"><span>📸 Photo bina permission use hogi?</span><span class="faq-toggle">+</span></div>
-      <div class="faq-a">Bilkul nahi. Bina written consent ke koi photo publish nahi hoti.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-q" onclick="toggleFaq(this)"><span>🚨 Galat content kaise report karein?</span><span class="faq-toggle">+</span></div>
-      <div class="faq-a">Email karein kesupdatess@gmail.com par ya feedback form use karein. 24-48 hrs mein action lenge.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-q" onclick="toggleFaq(this)"><span>⚖️ Legal issue ho toh?</span><span class="faq-toggle">+</span></div>
-      <div class="faq-a">Grievance Officer ko email karein. IT Act 2000 ke under 15 din mein resolution.</div>
-    </div>
-  </div>
-</div>
-
-<footer>
-  <div>🎓 KES Updates</div>
-  <div>Independent Student Portal | © 2026</div>
-</footer>
-
+<button id="kes-analytics-settings" type="button">Analytics settings</button>
+<aside id="kes-analytics-panel" aria-label="Optional website analytics" hidden><strong>Optional website analytics</strong><p>Allow Google Analytics to help us understand website usage? <a href="policy.html#privacy">Privacy details</a>. Student tools work either way.</p><div><button id="kes-analytics-allow" type="button">Allow</button><button id="kes-analytics-decline" type="button">No thanks</button></div></aside>
 <script>
-function setTheme(mode){
-  document.body.classList.remove('light','dark');
-  if(mode==='dark')document.body.classList.add('dark');
-  localStorage.setItem('theme',mode);
-}
-window.onload=()=>{
-  const saved=localStorage.getItem('theme')||'light';
-  setTheme(saved);
-  if(localStorage.getItem('kes_policy_agreed')==='true'){
-    const btn=document.getElementById('agreeBtn');
-    btn.textContent='✅ Already Acknowledged';
-    btn.classList.add('agreed');
-  }
-};
-function toggleFaq(el){
-  const item=el.parentElement;
-  const wasOpen=item.classList.contains('open');
-  document.querySelectorAll('.faq-item').forEach(f=>f.classList.remove('open'));
-  if(!wasOpen)item.classList.add('open');
-}
-function sharePolicy(){
-  if(navigator.share){
-    navigator.share({title:'KES Updates Policy',text:'Check out our policy',url:location.href}).catch(()=>copyLink());
-  }else{copyLink();}
-}
-function copyLink(){
-  navigator.clipboard.writeText(location.href).then(()=>showToast('✅ Link copied!')).catch(()=>{
-    const ta=document.createElement('textarea');ta.value=location.href;document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);showToast('✅ Link copied!');
-  });
-}
-function handleAgree(){
-  const btn=document.getElementById('agreeBtn');
-  if(btn.classList.contains('agreed'))return;
-  localStorage.setItem('kes_policy_agreed','true');
-  btn.textContent='✅ Acknowledged — Thank you!';
-  btn.classList.add('agreed');
-  showToast('✅ Policy acknowledged!');
-}
-function showToast(msg){
-  let t=document.querySelector('.toast');if(t)t.remove();
-  t=document.createElement('div');t.className='toast';t.textContent=msg;
-  document.body.appendChild(t);
-  setTimeout(()=>t.remove(),2000);
-}
+(()=>{const id='G-H7KVLBY669', key='kes_analytics_preference_v1', panel=document.getElementById('kes-analytics-panel');let choice=null,loaded=false;
+try{choice=localStorage.getItem(key)}catch(e){};
+window['ga-disable-'+id]=true;
+function enable(){window['ga-disable-'+id]=false;if(loaded){window.gtag('consent','update',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});return;}loaded=true;window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};window.gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});window.gtag('js',new Date());window.gtag('config',id,{allow_google_signals:false,allow_ad_personalization_signals:false,page_location:location.origin+location.pathname,page_referrer:document.referrer.split(/[?#]/)[0]});const tag=document.createElement('script');tag.async=true;tag.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.appendChild(tag);}
+function disable(){window['ga-disable-'+id]=true;if(loaded)window.gtag('consent','update',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});}
+function choose(value){choice=value;try{localStorage.setItem(key,value)}catch(e){};if(value==='allow')enable();else disable();panel.hidden=true;}
+document.getElementById('kes-analytics-allow').addEventListener('click',()=>choose('allow'));document.getElementById('kes-analytics-decline').addEventListener('click',()=>choose('decline'));document.getElementById('kes-analytics-settings').addEventListener('click',()=>{panel.hidden=!panel.hidden;if(!panel.hidden)document.getElementById('kes-analytics-allow').focus()});if(choice==='allow')enable();else if(choice!=='decline')panel.hidden=false;})();
 </script>
-
-</body>
-</html>
+</body></html>
